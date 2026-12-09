@@ -122,6 +122,10 @@ The Israel Police Firearms Licensing Division will state the reason. Common reas
 
 Improvements to skills, portal automation, or eligibility logic are welcome. Open a PR or issue on [tupe12334/israel-gun-license](https://github.com/tupe12334/israel-gun-license).
 
+## See also
+
+- [moadim](https://moadim.io/) — loop engineering: build, schedule & run agent loops.
+
 ## Disclaimer
 
 This tool automates interaction with publicly accessible government web portals on your behalf. You are responsible for the accuracy of the information you provide. Misrepresenting information on a firearms license application is a criminal offense under Israeli law. This is not legal advice.
